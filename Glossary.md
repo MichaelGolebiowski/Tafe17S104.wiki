@@ -37,3 +37,20 @@ A standardized query language for requesting information from a database. It is 
 
 <span id="Studio"><b>Visual Studio 2012</b></span>
 Microsoft Visual Studio is an integrated development environment developed by Microsoft and is used to develop programs for Windows and for creating websites, web apps, web services and mobile apps. It supports many programming languages including C#.
+
+### Table Attributes
+
+<b>Term</b>
+1. TermsID
+2. Description
+3. DueDays
+
+<b>State</b>
+1. StateCode
+2. StateName
+3. FirstZipCode
+4. LastZipCode
+
+<b>GLAccount</b>
+1. AccountNo
+2. Description
