@@ -38,19 +38,34 @@ A standardized query language for requesting information from a database. It is 
 <span id="Studio"><b>Visual Studio 2012</b></span>
 Microsoft Visual Studio is an integrated development environment developed by Microsoft and is used to develop programs for Windows and for creating websites, web apps, web services and mobile apps. It supports many programming languages including C#.
 
-### Table Attributes
+### The Features
 
-<b>Term</b>
+***
+<b>Term</b> 
+
+The term feature is used to process (add and modify) records related to terms.
+
+<u>Attributes:</u>
 1. TermsID
 2. Description
 3. DueDays
 
+***
 <b>State</b>
+
+The state feature is used to process records related to states.
+
+<u>Attributes:</u>
 1. StateCode
 2. StateName
 3. FirstZipCode
 4. LastZipCode
 
+***
 <b>GLAccount</b>
+
+The GLAccount feature is used to process records related to GLAccounts.
+
+<u>Attributes:</u>
 1. AccountNo
 2. Description
