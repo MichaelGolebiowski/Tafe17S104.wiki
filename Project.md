@@ -1,3 +1,3 @@
-## Project Title: Vendor Maintenance
+### Project Title: Vendor Maintenance
 
 Use the initial vendor maintenance application project code for further development. The project needs to develop the code to include addition and modification of Term, State and GLAccount features. We will use the branching feature in Git so that the development can be branched (in parallel) for feat_term1, feat_State1 and feat_GLAccount1 to be carried out by three developers.
